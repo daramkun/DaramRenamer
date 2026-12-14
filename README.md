@@ -3,14 +3,16 @@
 
 ## 요구사항
 - `.NET 10.0`
-- `Windows 11 26H2` 이상
+- 최소 OS: `Windows 10 22H2` 이상
+- 권장 OS: `Windows 11 26H2` 이상
 
 # DaramRenamer
 `DaramRenamer` is application program for batched filename change.
 
 ## Requirements
 - `.NET 10.0`
-- `Windows 11 26H2` or newer
+- Minimum OS: `Windows 10 22H2` or newer
+- Recommended OS: `Windows 11 26H2` or newer
 
 
 ----
